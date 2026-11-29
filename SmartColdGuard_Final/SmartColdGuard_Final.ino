@@ -57,7 +57,7 @@ constexpr uint8_t PIN_OLED_SCL = 9;
 
 // Demonstration-only thresholds (NOT clinical cold-chain requirements).
 constexpr float TEMP_LIMIT_C = 23.5f;
-constexpr float DOOR_DISTANCE_CM = 30.0f;
+constexpr float DOOR_DISTANCE_CM = 35.0f;
 constexpr int LIGHT_ALERT_RAW = 350;
 constexpr int DOOR_LDR_RAW = 350;
 constexpr uint32_t AUTH_WINDOW_MS = 60000UL;
